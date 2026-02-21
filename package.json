@@ -1,0 +1,16 @@
+{
+  "name": "land-registry",
+  "private": true,
+  "workspaces": [
+    "blockchain",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "blockchain:compile": "cd blockchain && npx hardhat compile",
+    "blockchain:deploy": "cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "blockchain:node": "cd blockchain && npx hardhat node",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev"
+  }
+}
